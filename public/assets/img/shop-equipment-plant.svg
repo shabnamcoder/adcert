@@ -1,0 +1,41 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="760">
+      <stop offset="0" stop-color="#2f6bde"></stop>
+      <stop offset="1" stop-color="#75a6ff"></stop>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0" stop-color="#061b49"></stop>
+      <stop offset="1" stop-color="#103a7c"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="32" fill="url(#g)"></rect>
+  <g opacity="0.28" stroke="#ffffff" stroke-width="8" fill="none">
+    <path d="M72 252 146 205 220 252 294 205 368 252 442 205 516 252"></path>
+    <path d="M146 205v118l74 47 74-47V205"></path>
+    <path d="M368 252v118l74 47 74-47V252"></path>
+  </g>
+
+  
+  <g transform="translate(610 130)">
+    <rect x="0" y="270" width="470" height="170" rx="10" fill="#dfe8f6" opacity="0.95"></rect>
+    <rect x="30" y="180" width="90" height="260" rx="12" fill="#c7d5ee"></rect>
+    <rect x="52" y="90" width="46" height="350" rx="12" fill="#ecf3ff"></rect>
+    <rect x="160" y="110" width="80" height="330" rx="12" fill="#cfdbf0"></rect>
+    <rect x="182" y="50" width="36" height="390" rx="12" fill="#eef5ff"></rect>
+    <rect x="285" y="210" width="96" height="230" rx="10" fill="#c8d7ee"></rect>
+    <rect x="410" y="150" width="28" height="290" rx="8" fill="#eef4fe"></rect>
+    <rect x="105" y="275" width="180" height="18" rx="8" fill="#9ab2d8"></rect>
+    <rect x="210" y="190" width="90" height="16" rx="8" fill="#9ab2d8"></rect>
+    <rect x="238" y="150" width="175" height="16" rx="8" fill="#9ab2d8"></rect>
+    <rect x="0" y="438" width="470" height="18" fill="#b8c9e5"></rect>
+    <g fill="#93adc8">
+      <circle cx="75" cy="160" r="6"></circle><circle cx="200" cy="125" r="6"></circle><circle cx="335" cy="226" r="6"></circle><circle cx="424" cy="140" r="6"></circle>
+    </g>
+  </g>
+
+  <rect x="38" y="520" width="560" height="148" rx="22" fill="url(#dark)" opacity="0.96"></rect>
+  <text x="74" y="598" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="60" font-weight="800">Technical Equipment</text>
+  <text x="76" y="643" fill="#dbebff" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="500">Research, pilot and industrial equipment platform</text>
+</svg>

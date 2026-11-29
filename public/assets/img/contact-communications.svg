@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="760">
+      <stop offset="0" stop-color="#071a3d"></stop>
+      <stop offset="0.65" stop-color="#0f4b7b"></stop>
+      <stop offset="1" stop-color="#0f8b8d"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="32" fill="url(#bg)"></rect>
+  <g opacity="0.18" stroke="#ffffff" stroke-width="3" fill="none">
+    <circle cx="960" cy="150" r="140"></circle><circle cx="210" cy="610" r="170"></circle>
+    <path d="M80 130h250l120 80h160l150 95"></path>
+  </g>
+
+  
+  <g transform="translate(650 150)">
+    <rect x="0" y="0" width="380" height="250" rx="20" fill="#ecf5ff"></rect>
+    <rect x="20" y="22" width="340" height="188" rx="10" fill="#ffffff"></rect>
+    <rect x="110" y="230" width="160" height="18" rx="8" fill="#d9e8f7"></rect>
+    <path d="M-10 248 h400 l40 40 h-480z" fill="#d7e6f6"></path>
+    <rect x="90" y="60" width="160" height="26" rx="13" fill="#eaf6ff"></rect>
+    <circle cx="58" cy="130" r="24" fill="#0f8b8d" opacity="0.9"></circle>
+    <rect x="95" y="115" width="170" height="16" rx="8" fill="#9bb7d6"></rect>
+    <rect x="95" y="148" width="210" height="16" rx="8" fill="#b7cade"></rect>
+    <rect x="95" y="180" width="130" height="16" rx="8" fill="#d1dceb"></rect>
+    <g fill="#0d5f9a">
+      <circle cx="295" cy="84" r="10"></circle><circle cx="320" cy="84" r="10"></circle><circle cx="345" cy="84" r="10"></circle>
+    </g>
+  </g>
+
+  <rect x="72" y="500" width="540" height="150" rx="24" fill="#ffffff" opacity="0.16"></rect>
+  <text x="105" y="575" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="800">Get in Touch</text>
+  <text x="106" y="622" fill="#dff6ff" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="500">Project inquiries, partnerships and technical discussions</text>
+</svg>

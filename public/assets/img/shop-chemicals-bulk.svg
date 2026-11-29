@@ -1,0 +1,48 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="760">
+      <stop offset="0" stop-color="#138a8f"></stop>
+      <stop offset="1" stop-color="#38b2ac"></stop>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="900" y2="0">
+      <stop offset="0" stop-color="#061b49"></stop>
+      <stop offset="1" stop-color="#103a7c"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="32" fill="url(#g)"></rect>
+  <g opacity="0.24" stroke="#ffffff" stroke-width="8" fill="none">
+    <path d="M72 252 146 205 220 252 294 205 368 252 442 205 516 252"></path>
+    <path d="M146 205v118l74 47 74-47V205"></path>
+    <path d="M368 252v118l74 47 74-47V252"></path>
+  </g>
+
+  
+  <g transform="translate(605 170)">
+    <ellipse cx="110" cy="360" rx="96" ry="16" fill="#0a5f64" opacity="0.35"></ellipse>
+    <ellipse cx="285" cy="360" rx="108" ry="16" fill="#0a5f64" opacity="0.35"></ellipse>
+    <ellipse cx="440" cy="360" rx="82" ry="14" fill="#0a5f64" opacity="0.35"></ellipse>
+
+    <path d="M20 80 h175 l35 255 H0 Z" fill="#f0f3f7"></path>
+    <path d="M33 100 h149 l26 210 H10 Z" fill="#ffffff"></path>
+    <rect x="35" y="138" width="145" height="40" rx="8" fill="#dfe9f5"></rect>
+    <text x="60" y="166" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" fill="#0d5f9a">BULK CHEMICAL</text>
+
+    <path d="M194 88 h182 l42 247 H162 Z" fill="#e6ebf2"></path>
+    <path d="M207 105 h154 l32 205 H182 Z" fill="#fbfdff"></path>
+    <rect x="214" y="140" width="150" height="40" rx="8" fill="#e5f7ef"></rect>
+    <text x="252" y="167" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800" fill="#2f9e44">CHEMICALS</text>
+
+    <g transform="translate(415 155)">
+      <ellipse cx="72" cy="196" rx="72" ry="16" fill="#0a5f64" opacity="0.35"></ellipse>
+      <rect x="10" y="30" width="125" height="160" rx="22" fill="#e1eef0" stroke="#eff8f9" stroke-width="10"></rect>
+      <ellipse cx="72" cy="31" rx="62" ry="14" fill="#d8eeee"></ellipse>
+      <path d="M20 55 C55 82 92 65 125 90 V160 H20 Z" fill="#8be0c4" opacity="0.95"></path>
+      <text x="42" y="125" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f6d75">25 kg</text>
+    </g>
+  </g>
+
+  <rect x="38" y="520" width="530" height="148" rx="22" fill="url(#dark)" opacity="0.96"></rect>
+  <text x="74" y="598" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="800">Specialty Chemicals</text>
+  <text x="76" y="643" fill="#dbebff" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="500">Bulk materials in bags, sacks and containers</text>
+</svg>
